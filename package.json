@@ -12,14 +12,14 @@
   },
   "dependencies": {
     "@apollo/client": "^3.7.5",
-    "@expo/metro-config": "^0.5.2",
-    "@expo/webpack-config": "^0.17.0",
+    "@expo/metro-config": "^58.0.25",
+    "@expo/webpack-config": "^19.0.1",
     "@react-native-async-storage/async-storage": "~1.17.3",
     "@react-native-picker/picker": "^2.4.2",
     "date-fns": "^2.29.3",
     "dotenv": "^16.0.3",
-    "expo": "~46.0.19",
-    "expo-linking": "~3.2.4",
+    "expo": "~58.1.1",
+    "expo-linking": "~58.0.17",
     "expo-status-bar": "~1.4.0",
     "formik": "^2.2.9",
     "graphql": "^15.8.0",
@@ -43,7 +43,7 @@
     "eslint-plugin-react": "^7.32.1",
     "eslint-plugin-react-native": "^4.0.0",
     "jest": "^27.5.1",
-    "jest-expo": "^47.0.1",
+    "jest-expo": "^58.0.16",
     "react-test-renderer": "^18.2.0"
   },
   "jest": {
